@@ -606,6 +606,7 @@
 ## Security
 
 - [Application Security](https://github.com/paragonie/awesome-appsec#readme)
+- [PhantomCollect](https://github.com/xsser01/phantomcollect) - Open-source Python tool for web security testing and browser data collection.
 - [Security](https://github.com/sbilly/awesome-security#readme)
 - [CTF](https://github.com/apsdehal/awesome-ctf#readme) - Capture The Flag.
 - [Cyber Security University](https://github.com/brootware/awesome-cyber-security-university#readme) - Free educational resources that focus on learning by doing.
